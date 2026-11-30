@@ -6,7 +6,7 @@ export const profile = {
   fullName: 'Fauzia Tuzzahra',
   role: 'Informatics Engineering Graduate',
   focus: ['Machine Learning', 'Data Analysis', 'UI/UX Design'],
-  location: 'Bandung, Indonesia',
+  location: 'South Jakarta, Indonesia',
   email: 'fauziatuzzahra99@gmail.com',
   linkedin: 'https://www.linkedin.com/in/fauzia-tuzzahra',
   linkedinHandle: 'fauzia-tuzzahra',

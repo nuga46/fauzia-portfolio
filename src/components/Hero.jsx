@@ -37,7 +37,7 @@ export default function Hero() {
           transition={{ duration: 1, ease }}
         >
           <Portrait />
-          <span className="hero-photo-tag mono">Bandung, Indonesia</span>
+          <span className="hero-photo-tag mono">{profile.location}</span>
         </motion.div>
 
         <div className="hero-copy">
