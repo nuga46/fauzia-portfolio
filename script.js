@@ -49,5 +49,56 @@
     items.forEach(function (el) { el.classList.add("visible"); });
   }
 
+  // Images: anything not yet uploaded to /assets is hidden instead of showing a broken icon.
+  function onImage(img, ok, fail) {
+    if (img.complete) { (img.naturalWidth > 0 ? ok : fail)(); return; }
+    img.addEventListener("load", ok, { once: true });
+    img.addEventListener("error", fail, { once: true });
+  }
+
+  var avatarImg = document.querySelector("[data-avatar]");
+  if (avatarImg) {
+    onImage(avatarImg, function () {}, function () { avatarImg.parentElement.classList.add("no-photo"); });
+  }
+
+  document.querySelectorAll(".gallery").forEach(function (gallery) {
+    var imgs = gallery.querySelectorAll("img");
+    var pending = imgs.length;
+    var loaded = 0;
+    var done = function () {
+      pending -= 1;
+      if (pending > 0) return;
+      if (loaded === 0) {
+        gallery.style.display = "none";
+        var project = gallery.closest(".project");
+        if (project) project.classList.add("no-media");
+      }
+    };
+    // Load gallery images eagerly so empty galleries collapse before they scroll into view.
+    imgs.forEach(function (img) {
+      img.loading = "eager";
+      onImage(img, function () { loaded += 1; done(); }, function () { img.remove(); done(); });
+    });
+  });
+
+  document.querySelectorAll(".thumb img").forEach(function (img) {
+    onImage(img, function () {}, function () { img.parentElement.classList.add("missing"); });
+  });
+
+  // Lightbox
+  var lightbox = document.getElementById("lightbox");
+  var lightboxImg = lightbox.querySelector("img");
+  var closeLightbox = function () { lightbox.hidden = true; lightboxImg.src = ""; document.body.style.overflow = ""; };
+  document.addEventListener("click", function (e) {
+    var img = e.target.closest(".gallery img, .thumb img");
+    if (!img) return;
+    lightboxImg.src = img.currentSrc || img.src;
+    lightboxImg.alt = img.alt;
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+  });
+  lightbox.addEventListener("click", function (e) { if (e.target !== lightboxImg) closeLightbox(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !lightbox.hidden) closeLightbox(); });
+
   document.getElementById("year").textContent = new Date().getFullYear();
 })();
