@@ -290,7 +290,7 @@ export const skills = {
   ],
   tools: [
     { group: 'Design & Editing', items: ['Canva', 'CapCut', 'VN Editor', 'Snapseed', 'Adobe Lightroom'] },
-    { group: 'Programming', items: ['VS Code', 'NetBeans', 'HTML5', 'MySQL', 'Figma', 'Python', 'TensorFlow'] },
+    { group: 'Programming', items: ['VS Code', 'HTML5', 'MySQL', 'Figma', 'Python', 'TensorFlow'] },
     { group: 'Documents', items: ['PowerPoint', 'Word', 'Excel', 'Google Docs'] },
   ],
 }

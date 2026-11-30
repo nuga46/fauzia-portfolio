@@ -58,18 +58,16 @@ export default function Design() {
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.35 }}
                 >
-                  <button type="button" className="work-thumb" onClick={() => !missing && open(w)} disabled={missing}>
-                    {missing ? (
-                      <span className="work-placeholder display" aria-hidden="true">{w.title}</span>
-                    ) : (
+                  {!missing && (
+                    <button type="button" className="work-thumb" onClick={() => open(w)}>
                       <img
                         src={asset(w.file)}
                         alt={w.title}
                         loading="lazy"
                         onError={() => setFailed((prev) => new Set(prev).add(w.file))}
                       />
-                    )}
-                  </button>
+                    </button>
+                  )}
                   <figcaption>
                     <span className="mono">{w.type === 'web' ? 'Web' : 'Graphic'}</span>
                     <h3>{w.title}</h3>
