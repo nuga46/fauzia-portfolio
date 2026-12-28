@@ -25,7 +25,7 @@ export default function Projects() {
                 {p.points && <Points points={p.points} />}
                 <Chips items={p.tech} variant="dark" />
               </div>
-              <Gallery images={p.images} />
+              <Gallery images={p.images} variant={p.gallery} />
             </Reveal>
           ))}
         </div>

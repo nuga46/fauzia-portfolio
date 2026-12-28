@@ -136,6 +136,47 @@ export const experiences = [
 
 export const projects = [
   {
+    tag: 'IT Team · Kementerian Ketenagakerjaan RI',
+    title: 'WFH Ergonomic Analysis Questionnaire Web App',
+    period: 'Oct 2026 – Dec 2026',
+    points: [
+      'Worked with the Occupational Safety and Health (K3) team to gather and analyze functional requirements for digitalizing the WFH ergonomic assessment questionnaire.',
+      'Designed user interfaces and system workflows for both respondents and internal administrators.',
+      'Developed the interactive questionnaire portal and an admin dashboard for response tracking and data management.',
+      'Implemented automated ergonomic scoring (NASA-TLX and Nordic Body Map), data validation, and functional testing for accurate assessment results.',
+    ],
+    tech: ['UI/UX Design', 'Web Development', 'NASA-TLX', 'Nordic Body Map', 'Admin Dashboard'],
+    gallery: 'screens',
+    images: [
+      ['ergo-1.jpg', 'Nordic Body Map musculoskeletal complaint form'],
+      ['ergo-2.jpg', 'NASA-TLX mental workload rating'],
+      ['ergo-4.jpg', 'WFH ergonomic analysis results'],
+      ['ergo-5.jpg', 'Admin dashboard with workload and risk distribution'],
+      ['ergo-3.jpg', 'NASA-TLX pairwise comparison weighting'],
+      ['ergo-6.jpg', 'Respondent identity step'],
+    ],
+  },
+  {
+    tag: 'Application Developer & UI/UX Designer · Kementerian Ketenagakerjaan RI',
+    title: 'KNK & PJKNK Service Applications',
+    period: 'Oct 2026 – Jan 2027',
+    points: [
+      'Developed web-based service applications (KNK and PJKNK) to streamline labor service data management and digital application submissions.',
+      'Designed user-centric UI/UX interfaces to improve user workflows and system accessibility.',
+      'Carried out feature enhancements, data validation, and debugging to keep business processes reliable.',
+      'Wrote User Manual Books to guide end users in operating the KNK and PJKNK systems.',
+    ],
+    tech: ['UI/UX Design', 'Web Development', 'Data Validation', 'User Manual'],
+    gallery: 'screens',
+    images: [
+      ['knk-1.jpg', 'SKP KNK and SKP PJKNK landing page'],
+      ['knk-2.jpg', 'Applicant dashboard'],
+      ['knk-3.jpg', 'SKP PJKNK submission form, step 1'],
+      ['knk-4.jpg', 'Officer dashboard with application statistics'],
+      ['knk-5.jpg', 'Account login page'],
+    ],
+  },
+  {
     tag: 'Final Project (Thesis) · Lead Researcher',
     title: 'Sentiment Analysis of Gojek App User Reviews using LSTM',
     period: 'Nov 2025 – Apr 2026',

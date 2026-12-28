@@ -30,6 +30,8 @@ automatically (design works show a placeholder), so you can add them gradually.
 | `len-1.jpg` … `len-4.jpg` | PT Len Industri (certificate, assessment, photos) |
 | `gopay-1.jpg` … `gopay-3.jpg` | GoPay Student Ambassador |
 | `lica-1.jpg` … `lica-4.jpg` | Lica Social Club |
+| `ergo-1.jpg` … `ergo-6.jpg` | WFH Ergonomic Analysis app screenshots |
+| `knk-1.jpg` … `knk-5.jpg` | KNK & PJKNK service app screenshots |
 | `thesis-1.jpg` … `thesis-3.jpg` | Thesis app screenshots |
 | `jktgo-1.jpg`, `jktgo-2.jpg` | JKT GO! app screens |
 | `webinar-1.jpg`, `webinar-2.jpg` | Webinar Design HMIF 2024 |
