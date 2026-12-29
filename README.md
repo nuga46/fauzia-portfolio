@@ -35,7 +35,7 @@ automatically (design works show a placeholder), so you can add them gradually.
 | `logo-bangkit.png` | Kampus Merdeka / Bangkit logo (Education) |
 | `ergo-1.jpg` … `ergo-6.jpg` | WFH Ergonomic Analysis app screenshots |
 | `knk-1.jpg` … `knk-5.jpg` | KNK & PJKNK service app screenshots |
-| `thesis-1.jpg` … `thesis-3.jpg` | Thesis app screenshots |
+| `thesis-1.jpg` … `thesis-3.jpg` | Thesis: sentiment prediction page, training & evaluation page, confusion matrix (scenario 1) |
 | `jktgo-1.jpg` | JKT GO! app screens |
 | `webinar-1.jpg`, `webinar-2.jpg` | Webinar Design HMIF 2024 |
 | `iffest-1.jpg`, `iffest-2.jpg` | IF Fest 2024 |

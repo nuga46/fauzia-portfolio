@@ -192,9 +192,9 @@ export const projects = [
     ],
     tech: ['Python', 'TensorFlow', 'LSTM', 'NLP'],
     images: [
-      ['thesis-1.jpg', 'Sentiment prediction input page'],
-      ['thesis-2.jpg', 'LSTM sentiment analysis system home page'],
-      ['thesis-3.jpg', 'LSTM test results table'],
+      ['thesis-1.jpg', 'Sentiment prediction page showing a negative review result', 'doc'],
+      ['thesis-2.jpg', 'Training & evaluation page with dataset upload', 'doc'],
+      ['thesis-3.jpg', 'Confusion matrix for scenario 1', 'doc'],
     ],
   },
   {
