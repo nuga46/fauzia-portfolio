@@ -32,6 +32,7 @@ without running either, run `npm run image-sizes` and commit the updated file.
 |---|---|
 | `photo.jpg` | Profile photo (hero). Portrait 4:5 works best. |
 | `kemnaker-1.jpg` … `kemnaker-3.jpg` | Kemnaker: internship kick off, Kemnaker RI building, with fellow interns |
+| `satucerita-1.jpg` … `satucerita-3.jpg` | Satu Cerita WO: Reels grid, Instagram Story concepts, content pillar & calendar (teammate names masked) |
 | `len-1.jpg`, `len-2.jpg` | PT Len Industri certificate and assessment sheet |
 | `len-3.jpg` … `len-6.jpg` | PT Len photos: with the Sprint bike, MOLINAS team, MOLINAS venue, TNI visit at C4ISR |
 | `gopay-1.jpg` | GoPay letter of recommendation |

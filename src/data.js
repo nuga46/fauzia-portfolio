@@ -82,7 +82,11 @@ export const experiences = [
       ['Content Strategy & Direction', 'Conceptualized content ideas and wrote detailed briefs for talents and video editors to keep weekly social media uploads consistent.'],
       ['Audience Engagement', 'Created content that reached 10,000+ engagements across social media platforms.'],
     ],
-    images: [],
+    images: [
+      ['satucerita-1.jpg', 'Satu Cerita Wedding Organizer Instagram Reels, including one at 266K views'],
+      ['satucerita-2.jpg', 'Interactive Instagram Story concepts: poll, emoji slider, quiz, and question box', 'doc'],
+      ['satucerita-3.jpg', 'Content pillar and content calendar for Reels and TikTok', 'doc'],
+    ],
   },
   {
     org: 'Lica Social Club',
