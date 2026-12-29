@@ -45,6 +45,7 @@ export const education = [
     detail: 'MSIB Batch 7 · Led by Google, GoTo & Traveloka · Machine Learning Path',
     note: 'Grade A (Distinction)',
     period: 'Sep 2024 – Dec 2024',
+    logo: ['logo-bangkit.png', 'Kampus Merdeka and Bangkit Academy (Google, GoTo, Traveloka)'],
   },
   {
     school: 'MAN 3 Palembang',
@@ -90,10 +91,9 @@ export const experiences = [
       'Oversaw event logistics and preparation to maintain operational quality.',
     ],
     images: [
-      ['lica-1.jpg', 'Lica Social Club yoga event'],
-      ['lica-2.jpg', 'Lica Social Club participants'],
-      ['lica-3.jpg', 'Lica Social Club tennis event'],
-      ['lica-4.jpg', 'Lica Social Club event'],
+      ['lica-1.jpg', 'Outdoor yoga session by Lica Social Club'],
+      ['lica-2.jpg', 'Pinklates event photobooth, 18 January 2026'],
+      ['lica-3.jpg', 'Documenting the Pinklates event'],
     ],
   },
   {
@@ -106,12 +106,15 @@ export const experiences = [
       'Developed a customer complaint mapping system to evaluate service quality and plan follow-up strategies.',
       'Classified technical damage reports and identified replacement components to speed up the warranty claim process.',
       'Facilitated industrial visits from stakeholders including the Ministry, TNI, and academic institutions.',
+      'Completed the On The Job Training with grade A and an average assessment score of 93.17.',
     ],
     images: [
-      ['len-1.jpg', 'PT Len Industri internship certificate'],
-      ['len-2.jpg', 'PT Len Industri internship assessment'],
-      ['len-3.jpg', 'At PT Len Industri'],
-      ['len-4.jpg', 'PT Len Industri building'],
+      ['len-3.jpg', 'With the Sprint electric motorcycle at PT Len Industri'],
+      ['len-1.jpg', 'PT Len Industri On The Job Training certificate, grade A', 'doc'],
+      ['len-2.jpg', 'On The Job Training assessment sheet, average 93.17', 'doc'],
+      ['len-4.jpg', 'Team at the National Electric Motorcycle (MOLINAS) launch'],
+      ['len-5.jpg', 'MOLINAS launch venue'],
+      ['len-6.jpg', 'TNI industrial visit at Len C4ISR'],
     ],
   },
   {
@@ -126,11 +129,7 @@ export const experiences = [
       'Led the group in every activity carried out.',
       'Promoted the GoPay Indonesia application.',
     ],
-    images: [
-      ['gopay-1.jpg', 'GoPay content on social media'],
-      ['gopay-2.jpg', 'GoPay Student Ambassador acceptance'],
-      ['gopay-3.jpg', 'GoPay Student Ambassador activity report'],
-    ],
+    images: [['gopay-1.jpg', 'GoPay Student Ambassador letter of recommendation', 'doc']],
   },
 ]
 
@@ -203,10 +202,7 @@ export const projects = [
       'My role (Machine Learning): built recommendation models for tourism and hotels with TensorFlow using numerical and categorical data. Preprocessing used Label Encoding and MinMaxScaler. The neural network uses embedding layers and L2 regularization, trained with binary cross-entropy loss and the Adam optimizer to estimate popularity, with Dropout to prevent overfitting. Recommendations combine model predictions with filters such as price, rating, and category, and text preprocessing extracts category, price, rating, and region from user input.',
     ],
     tech: ['TensorFlow', 'Recommender System', 'NLP', 'Python'],
-    images: [
-      ['jktgo-1.jpg', 'JKT GO! app screens'],
-      ['jktgo-2.jpg', 'JKT GO! chatbot screen'],
-    ],
+    images: [['jktgo-1.jpg', 'JKT GO! app screens: splash, home, chatbot, recommendations, and destination detail', 'doc']],
   },
   {
     tag: 'Information System Final Project',

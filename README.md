@@ -27,13 +27,15 @@ automatically (design works show a placeholder), so you can add them gradually.
 | File | Where it appears |
 |---|---|
 | `photo.jpg` | Profile photo (hero). Portrait 4:5 works best. |
-| `len-1.jpg` … `len-4.jpg` | PT Len Industri (certificate, assessment, photos) |
-| `gopay-1.jpg` … `gopay-3.jpg` | GoPay Student Ambassador |
-| `lica-1.jpg` … `lica-4.jpg` | Lica Social Club |
+| `len-1.jpg`, `len-2.jpg` | PT Len Industri certificate and assessment sheet |
+| `len-3.jpg` … `len-6.jpg` | PT Len photos: with the Sprint bike, MOLINAS team, MOLINAS venue, TNI visit at C4ISR |
+| `gopay-1.jpg` | GoPay letter of recommendation |
+| `lica-1.jpg` … `lica-3.jpg` | Lica Social Club: yoga, Pinklates photobooth, documenting the event |
+| `logo-bangkit.png` | Kampus Merdeka / Bangkit logo (Education) |
 | `ergo-1.jpg` … `ergo-6.jpg` | WFH Ergonomic Analysis app screenshots |
 | `knk-1.jpg` … `knk-5.jpg` | KNK & PJKNK service app screenshots |
 | `thesis-1.jpg` … `thesis-3.jpg` | Thesis app screenshots |
-| `jktgo-1.jpg`, `jktgo-2.jpg` | JKT GO! app screens |
+| `jktgo-1.jpg` | JKT GO! app screens |
 | `webinar-1.jpg`, `webinar-2.jpg` | Webinar Design HMIF 2024 |
 | `iffest-1.jpg`, `iffest-2.jpg` | IF Fest 2024 |
 | `euphoria-1.jpg`, `euphoria-2.jpg` | Technology Euphoria 2022 |

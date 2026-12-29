@@ -6,13 +6,14 @@ import { useLightbox } from './Lightbox.jsx'
 const SCREENS_VISIBLE = 5
 
 // Renders a photo collage. Images whose files are missing are dropped; if none load, nothing renders.
+// An image entry is [file, alt] or [file, alt, 'doc']; 'doc' shows the whole image (certificates, letters).
 // variant="screens" is for wide app screenshots: one large image on top and a row of thumbnails.
 export default function Gallery({ images = [], className = '', variant }) {
   const [failed, setFailed] = useState(() => new Set())
   const openLightbox = useLightbox()
 
   const items = images
-    .map(([file, alt]) => ({ src: asset(file), alt }))
+    .map(([file, alt, kind]) => ({ src: asset(file), alt, doc: kind === 'doc' }))
     .filter((item) => !failed.has(item.src))
 
   if (items.length === 0) return null
@@ -30,7 +31,7 @@ export default function Gallery({ images = [], className = '', variant }) {
           <button
             key={item.src}
             type="button"
-            className="collage-item"
+            className={`collage-item ${item.doc ? 'is-doc' : ''}`}
             onClick={() => openLightbox(items, i)}
             aria-label={more ? `${item.alt} (+${hidden} more)` : undefined}
           >

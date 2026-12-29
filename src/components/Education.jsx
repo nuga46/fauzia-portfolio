@@ -1,5 +1,14 @@
+import { useState } from 'react'
 import { education } from '../data.js'
+import { asset } from '../lib.js'
 import { Reveal, SectionTitle } from './ui.jsx'
+
+function Logo({ logo }) {
+  const [missing, setMissing] = useState(false)
+  if (!logo || missing) return null
+  const [file, alt] = logo
+  return <img className="edu-logo" src={asset(file)} alt={alt} loading="lazy" onError={() => setMissing(true)} />
+}
 
 export default function Education() {
   return (
@@ -15,6 +24,7 @@ export default function Education() {
                 <p>{e.detail}</p>
                 <p className="edu-note">{e.note}</p>
                 <p className="mono edu-period">{e.period}</p>
+                <Logo logo={e.logo} />
               </div>
             </Reveal>
           ))}
