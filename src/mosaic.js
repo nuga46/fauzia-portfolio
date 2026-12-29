@@ -91,9 +91,9 @@ export function layoutMosaic(ratios, width, { gap = 10, compact = false } = {}) 
   const n = ratios.length
   const narrow = width < 420
   // Preferred overall height grows with the number of photos; phones get a bit more height.
-  const shape = n <= 2 ? 0.75 : n === 3 ? 0.75 : 1.05
+  const shape = n <= 3 ? 0.7 : 0.95
   const target = width * shape * (narrow ? 1.15 : 1) * (compact ? 0.55 : 1)
-  const maxHeight = compact ? 260 : narrow ? 560 : 540
+  const maxHeight = compact ? 220 : narrow ? 460 : 420
   // Smallest comfortable tile side: below this, photos get hard to read.
   const minSide = Math.max(compact ? 60 : 100, width * 0.26)
 

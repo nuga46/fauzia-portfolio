@@ -16,7 +16,7 @@ export default function WhatsAppFloat() {
       transition={{ delay: 1.2, type: 'spring', stiffness: 260, damping: 18 }}
       whileHover={{ scale: 1.08 }}
     >
-      <WhatsAppIcon width="28" height="28" />
+      <WhatsAppIcon width="24" height="24" />
     </motion.a>
   )
 }
