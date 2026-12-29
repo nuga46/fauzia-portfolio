@@ -27,6 +27,7 @@ automatically (design works show a placeholder), so you can add them gradually.
 | File | Where it appears |
 |---|---|
 | `photo.jpg` | Profile photo (hero). Portrait 4:5 works best. |
+| `kemnaker-1.jpg` … `kemnaker-3.jpg` | Kemnaker: internship kick off, Kemnaker RI building, with fellow interns |
 | `len-1.jpg`, `len-2.jpg` | PT Len Industri certificate and assessment sheet |
 | `len-3.jpg` … `len-6.jpg` | PT Len photos: with the Sprint bike, MOLINAS team, MOLINAS venue, TNI visit at C4ISR |
 | `gopay-1.jpg` | GoPay letter of recommendation |

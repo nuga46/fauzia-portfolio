@@ -67,7 +67,11 @@ export const experiences = [
       ['Policy Analysis & Governance', 'Conducted policy analysis and served as rapporteur for revisions of Kepmenaker No. 187/1999 on workplace chemical safety.'],
       ['Project Management', 'Managed project documentation and coordinated inter-departmental discussions to align IT systems with national K3 standards.'],
     ],
-    images: [],
+    images: [
+      ['kemnaker-1.jpg', 'Kick Off of the Kemnaker Graduate Internship Program Batch 2, Jakarta, 23 September 2026'],
+      ['kemnaker-2.jpg', 'Kemnaker RI headquarters'],
+      ['kemnaker-3.jpg', 'With fellow Kemnaker interns'],
+    ],
   },
   {
     org: 'Satu Cerita Wedding Organization',
