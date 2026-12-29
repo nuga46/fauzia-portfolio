@@ -4,7 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "image-sizes": "node scripts/image-sizes.mjs",
+    "predev": "node scripts/image-sizes.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/image-sizes.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },

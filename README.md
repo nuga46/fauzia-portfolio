@@ -24,6 +24,10 @@ npm run preview  # preview the production build
 Put images in `public/images/` using exactly these names (`.jpg`, lowercase). Missing images are hidden
 automatically (design works show a placeholder), so you can add them gradually.
 
+Galleries arrange photos by their real size, so any orientation works and nothing gets cropped.
+`npm run dev` and `npm run build` refresh `src/image-sizes.json` automatically. After adding images
+without running either, run `npm run image-sizes` and commit the updated file.
+
 | File | Where it appears |
 |---|---|
 | `photo.jpg` | Profile photo (hero). Portrait 4:5 works best. |

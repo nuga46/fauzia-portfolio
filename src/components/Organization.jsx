@@ -14,7 +14,7 @@ export default function Organization() {
               <h3 className="display">{o.role}</h3>
               <p className="org-name">{o.org}</p>
               <ul className="points">{o.points.map((p) => <li key={p}>{p}</li>)}</ul>
-              <Gallery images={o.images} className="collage-sm" />
+              <Gallery images={o.images} className="collage-sm" compact />
             </Reveal>
           ))}
         </div>
